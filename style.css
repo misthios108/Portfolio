@@ -49,7 +49,7 @@ body{
     /* background-color: red;     */
     display: flex;
     align-items: center;
-    justify-content: right;
+    justify-content: flex-end;
     gap: 20px;
     
 }
@@ -58,4 +58,57 @@ body{
     font-family: 'Courier New', Courier, monospace;
     text-decoration: none;
     color: #fff;
+}
+
+.callbutton{
+    height: 90%;
+    width: 20%;
+    background-color: #fff;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    padding: 0px 0px 0px 10px;
+}
+
+.callbutton button{
+    height: 100%;
+    width: 100%;
+    padding: 10px 20px;
+    text-decoration: none;
+    appearance: none;
+    border: none;
+    background-color: transparent;
+    font-size: large;
+    font-weight: bold;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.callbutton button span{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.svgsp{
+    height: auto;
+    aspect-ratio: 1/1;
+    background-color: aqua;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.callbutton img{
+    width: 20px;      
+    height: 100%;     
+    margin-left: 8px;
+    display: flex;
+    fill: white;
 }
